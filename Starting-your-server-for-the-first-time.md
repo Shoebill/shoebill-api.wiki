@@ -1,8 +1,8 @@
-After you successfully configurated your server, you can use the example gamemode that is delivered with the archive, to get a first taste of your new server. Gamemodes and plugins are .jar-Files which contain the compiled bytecode, assets and a gamemode.yml or plugin.yml.
+After you successfully configurated your server, you can use the example gamemode that is delivered with the archive to get a first taste of your new server. Gamemodes and plugins are .jar-Files which contain the compiled bytecode, assets and a gamemode.yml or plugin.yml.
 
 # Example Gamemode LVDM
 
-There you should be an example-lvdm-*.jar file in your shoebill/gamemodes folder. If not, or the packed one is making you problems, you can download the newest version of the example here: [Jenkins](http://ci.gtaun.net/job/example-lvdm/lastSuccessfulBuild/artifact/target/example-lvdm-1.0-SNAPSHOT.jar).
+There should be an example-lvdm-*.jar file in your shoebill/gamemodes folder. If not, or the packed one is making you problems, you can download the newest version of the example here: [Jenkins](http://ci.gtaun.net/job/example-lvdm/lastSuccessfulBuild/artifact/target/example-lvdm-1.3-SNAPSHOT.jar).
 
 # Setting up resources.yml
 
