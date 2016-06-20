@@ -35,23 +35,23 @@ public class TimerTest extends Plugin {
 ### Kotlin
 ```kotlin
 class TimerTest: Plugin() {
-    private var minuteTimer: Timer? = null
-    private var hourlyTimer: Timer? = null
+    private lateinit var minuteTimer: Timer
+    private lateinit var hourlyTimer: Timer
 
     override fun onEnable() {
         minuteTimer = Timer.create(60000, 1, { i -> 
             logger.info("A minute has passed")
         })
-        minuteTimer?.start()
+        minuteTimer.start()
 
         hourlyTimer = Timer.create(60*60*1000, { i -> 
             logger.info("An another hour has passed")
         })
-        hourlyTimer?.start()
+        hourlyTimer.start()
     }
 
     override fun onDisable() {
-        hourlyTimer?.stop()
+        hourlyTimer.stop()
     }
 }
 ```
