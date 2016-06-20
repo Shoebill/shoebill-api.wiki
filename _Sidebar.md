@@ -7,3 +7,4 @@
 # Basics
 * [Events](https://github.com/Shoebill/shoebill-api/wiki/Responding-to-events,-such-as-OnPlayerConnect)
 * [Commands](https://github.com/Shoebill/shoebill-api/wiki/Creating-simple-commands)
+* [Timers](https://github.com/Shoebill/shoebill-api/wiki/Timers)
